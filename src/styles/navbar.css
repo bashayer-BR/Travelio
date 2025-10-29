@@ -1,0 +1,89 @@
+.navbar{
+  background-color: transparent;
+  font-family: "Pacifico", serif
+}
+nav .navbar-brand{
+   color: var(--text-color-first);
+   font-weight: bold;
+   /* font-family: 'Playfair', sans-serif; */
+}
+nav #navbarText .navbar-nav , 
+nav #navbarText .navbar-nav  .nav-link
+{
+  color:var(--text-color-first);
+  font-weight:700;
+}
+.navbar-toggler {
+  background-color: var(--text-color-second); /* غيريها للونك المفضل */
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar.scrolled {
+  background-color: #fff; /* خلفية بيضاء عند التمرير */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* ظل خفيف */
+}
+nav #navbarText .navbar-nav  .so {
+  padding-right: 10px;
+  text-align: center;
+  border-radius: 30px;
+  border: 2px solid var(--text-color-first);
+  color: var(--text-color-first);
+  transition: all .4s ease-in-out;
+}
+nav #navbarText .navbar-nav  .so:hover{
+  background-color: var(--text-color-first);
+  color: #fff;
+}
+
+
+/*  */
+/* لما تكون الشاشة صغيرة */
+/* على الشاشات الصغيرة */
+@media (max-width: 768px) {
+  /* نثبت الشريط بالأعلى */
+   nav .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1050;
+    background-color: #fff;
+  }
+
+  /* نخلي القائمة تطلع من أسفل الشاشة */
+  .navbar-collapse {
+    position: fixed !important;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+    padding: 1rem 0;
+    transition: transform 0.6s ease;
+    transform: translateY(100%); /* مخفية */
+  }
+
+  /* لما تنفتح */
+  .navbar-collapse.show {
+    transform: translateY(0); /* تطلع لفوق */
+  }
+
+  /* نمنع الأنيميشن الأصلية من Bootstrap */
+  .navbar-collapse.collapse {
+    display: block !important;
+  }
+
+  /* نخلي المحتوى ما يتغطى */
+  body {
+    /* padding-bottom: 60px; */
+  }
+}
+
+
+
+

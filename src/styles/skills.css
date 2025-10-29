@@ -1,0 +1,62 @@
+.skills{
+   
+    position: relative;
+    /* height: 500px; */
+    margin: auto;
+   width: 70%;
+    font-family: "Pacifico", serif
+
+}
+.skills .cir-top{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-color:rgba(var(--text-color-first-rgb),.1) ;
+    border-radius: 50%;
+}
+.skills .cir-bottom{
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 150px;
+    height: 150px;
+    background-color:rgba(var(--text-color-second-rgb),.1) ;
+    border-radius: 50%;
+}
+
+.skills .progress-circle {
+ --thickness: 12px;
+  width: clamp(80px, 12vw, 120px); /* يتغير حسب حجم الشاشة */
+  height: clamp(80px, 12vw, 120px);
+  border-radius: 50%;
+  background: conic-gradient(var(--text-color-first) calc(var(--value1) * 1%), #e9ecef 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-weight: 600;
+  color: var(--text-color-first);
+  transition: background 0.6s ease;
+  margin: 0 auto;
+}
+
+.progress-circle::before {
+ content: "";
+  position: absolute;
+  width: calc(100% - var(--thickness) * 2);
+  height: calc(100% - var(--thickness) * 2);
+  background: #fff;
+  border-radius: 50%;
+}
+
+.progress-circle span {
+  position: relative;
+  font-size: clamp(0.8rem, 1.5vw, 1.2rem); /* يتغير حسب حجم الشاشة */
+}
+.swiper-button-prev , .swiper-button-next{
+    color: var(--text-color-first);
+}
+.swiper-button-disabled{
+    color: var(--text-color-second);
+}
+

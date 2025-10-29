@@ -1,0 +1,55 @@
+.welcom {
+  width: 100%;
+  height: 100vh;/* يغطي كامل الشاشة*/
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url('../images/Cloulds.jpg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+  padding-block: 15px;
+  font-family: "Allan", sans-serif;
+}
+
+.welcom .row {
+    /* background-color: var(--bg-color); */
+  height: 100%;
+  margin: 0; /* إزالة أي مسافات افتراضية */
+  border-radius: 20px;
+   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.left-col h1 , .right-col .inside h1{
+    color:var(--text-color-first);
+    font-weight: bolder;
+    text-align: end;
+}
+.left-col h1.text-2 ,.right-col .inside h1.text-2{
+    color:var(--text-color-second)
+}
+.right-col {
+  background-image: url('../images/Cloulds.jpg');
+  background-size: cover;      /* تغطي كامل العمود */
+  background-position: center; /* توسيط الصورة */
+  background-repeat: no-repeat;
+  height: 100%;
+
+}
+.center-button{
+    background-color:rgba( var(--text-color-second-rgb), .8);
+    font-size: 40px;
+    color: var(--bg-color);
+    border: 15px solid rgba(var(--text-color-first-rgb), .6);
+    border-radius: 50%;
+    padding: 5px;
+    padding-inline: 8px;
+      font-family: "Pacifico", serif
+}
+.center-button:hover{
+  background-color: rgba( var(--text-color-first-rgb), .8);
+    border: 15px solid rgba(var(--text-color-second-rgb), .6);
+
+}
+@media (max-width: 991px) {
+  .welcom ,.right-col ,.welcom .row,.left-col{
+    height: 40vh;
+  }
+}
+

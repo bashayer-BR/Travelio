@@ -1,38 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allan:wght@400;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* cursor: url('./images/rocket.png'), auto; */
+
+   
+}
+body{
+  /* height: 2000px; */
+  /* font-family: 'Playfair Display', sans-serif; */
+    font-family: "Pacifico", serif
+}
+:root {
+
+  --bg-color: #ffffff;        /* خلفية الموقع */
+  --text-color-first:#058493;
+  --text-color-second:#b1b1a9;
+  --text-color-second-rgb:177, 177, 169;
+  --text-color-first-rgb:5, 132, 147;
+  --swiper-theme-color:#058493;
+  --section-bg: rgba(249, 249, 249,.2);      /* خلفية الغيوم أو الأقسام */
+  --border-color: #e0e0e0;     /* الحدود الناعمة */
+  --font-main: 'Poppins', sans-serif;
+}
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background-color: var(--bg-color);
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  /* padding: 40px 20px; */
+  /* font-family: var(--font-main); */
+ 
 }
 
-.App-link {
-  color: #61dafb;
-}
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+
+
+
+
+
+
+

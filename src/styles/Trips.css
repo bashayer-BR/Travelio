@@ -1,0 +1,163 @@
+.trips{
+    background: url('../images/back1.jpg') center center no-repeat ;
+    background-size: cover;
+    position: relative;
+    color: white;
+    font-family: "Pacifico", serif
+
+}
+.trips::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(var(--text-color-second-rgb), 0.8); /*أبيض نصف شفاف*/
+    z-index: 0;
+}
+.trips p{
+   font-family: "Allan", sans-serif;
+}
+.trips .container {
+  position: relative;
+  z-index: 1; /* المحتوى فوق طبقة الـ overlay */
+  text-align: center;
+}
+.trips ul{
+  background-color: var(--text-color-second);
+  width: fit-content;
+  border-radius: 50px;
+}
+.trips ul li .nav-link{
+  color: white;
+  width: 200px;
+   font-family: "Allan", sans-serif;
+}
+.trips ul.nav-pills .nav-link.active {
+  background-color: rgba(var(--text-color-first-rgb), 0.8);
+  border-radius: 50px
+}
+.trips .tab-content .tab-pane .trip-item{
+  position: relative;
+}
+.trips .tab-content .tab-pane .card img{
+  width: 100%;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  background: rgba(var(--text-color-first-rgb), 0.55);
+  opacity: 0;
+  width: 100%;
+  height: 0;
+  transition: all 1s ease;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+  height: 100%;
+}
+.trips .tab-content #pills-profile .booking{
+ /* background-color: rgba(var(--text-color-second-rgb), 0.4); */
+  background: url(/public/images/contactForm.png) center no-repeat;
+  position: relative;
+
+}
+.trips .tab-content #pills-profile .booking::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(var(--text-color-first-rgb), 0.2); /*أبيض نصف شفاف*/
+    z-index: 0;
+}
+.trips .tab-content #pills-profile .booking .input-group span i,
+.trips .tab-content #pills-contact  .contact .input-group span i{
+  color: var(--text-color-second);
+}
+.trips .tab-content #pills-profile .booking .input-group .form-floating input,
+.trips .tab-content #pills-profile .booking .input-group .form-floating select,
+.trips .tab-content #pills-profile .booking .input-group .form-floating textarea,
+.trips .tab-content #pills-contact  .contact .input-group .form-floating input,
+.trips .tab-content #pills-contact  .contact .input-group .form-floating select,
+.trips .tab-content #pills-contact  .contact .input-group .form-floating textarea{
+  color: var(--text-color-first);
+}
+.trips .tab-content #pills-profile .booking button{
+  outline: 1px solid var(--text-color-second);
+  color: var(--text-color-second);
+  background-color: var(--text-color-first);
+  z-index: 2;
+  position: relative;
+}
+
+.trips .tab-content #pills-contact  .contact{
+  background: url(/public/images/contactForm.png) center no-repeat;
+  position: relative;
+}
+.trips .tab-content #pills-contact  .contact button{
+  outline: 1px solid var(--text-color-second);
+  color: var(--text-color-second);
+  background-color: var(--text-color-first);
+  position: relative;
+  z-index: 1;
+  
+ 
+}
+
+.trips .tab-content #pills-contact  .contact button::before ,
+.trips .tab-content #pills-profile .booking button::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: var(--text-color-second); /*أبيض نصف شفاف*/
+  transition: all 1s ease; 
+  z-index: 0;
+  border-radius: 5px;
+   
+}
+.trips .tab-content #pills-contact  .contact button:hover,
+.trips .tab-content #pills-profile .booking button:hover{
+    outline: 1px solid var(--text-color-first);
+  color: var(--text-color-first);
+  /* background-color: var(--text-color-second); */
+  
+}
+.trips .tab-content #pills-contact .contact button span,
+ .trips .tab-content #pills-profile .booking button span{
+  position: relative;
+  z-index: 1; /* نص الزر فوق الخلفية */
+}
+.trips .tab-content #pills-contact  .contact button:hover::before,
+.trips .tab-content #pills-profile .booking button:hover::before{
+  width: 100%;
+}
+.trips .tab-content #pills-contact{
+  position: relative;
+}
+.trips .tab-content #pills-contact .Subscribe{
+  background-color: rgba(var(--text-color-first-rgb), 0.7);
+  position: absolute;
+  bottom: -30%;
+  left: 10%;
+}
+.trips .tab-content #pills-contact .Subscribe button{
+   color: var(--text-color-first);
+     background-color: var(--text-color-second);
+}
+/*  */
+
+@media (max-width: 576px) {
+  .trips .tab-content #pills-contact .Subscribe{
+  background-color: rgba(var(--text-color-first-rgb), 0.7);
+  position: absolute;
+  bottom: -40%;
+  left: 10%;
+}
+}
